@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Новогодний набор: Елена Андронова, перманентный макияж</title>
+<style>
+:root{--a:#b0566a}*{box-sizing:border-box}
+body{margin:0;background:#faf8f5;color:#222;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:26px;line-height:1.2;margin:8px 0 6px;color:var(--a)}
+h2{font-size:19px;margin:0 0 8px}h3{font-size:15px;margin:16px 0 6px}
+section{background:#fff;border:1px solid #e8e3dc;border-top:3px solid var(--a);border-radius:12px;padding:16px;margin-top:16px}
+.t{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f4f0;border-radius:8px;padding:12px}
+.n{margin:0 0 8px;font-size:14px;color:#6a645c}
+button{margin-top:8px;width:100%;min-height:46px;border:0;border-radius:10px;background:var(--a);color:#fff;font:600 16px system-ui,sans-serif;cursor:pointer}
+</style></head><body><main>
+<h1>Новогодний набор</h1>
+<p>Елена Андронова, перманентный макияж</p>
+<p class="n">Любой текст можно поправить прямо здесь: нажмите на него, измените и скопируйте.</p>
+<section><h2>Поздравительный пост</h2><div class="t" id="post" contenteditable="true">С наступающим Новым годом!
+
+Желаю вам лёгких утр, хорошего настроения и поводов улыбаться своему отражению. Спасибо, что доверяете мне своё лицо.
+
+Елена Андронова, перманентный макияж, Мытищи</div><button type="button" data-t="post">Копировать</button></section><section><h2>Пост про график</h2><p class="n">Перед публикацией впишите свои даты вместо слов в квадратных скобках.</p><div class="t" id="sched" contenteditable="true">График на праздники
+
+Не работаю: [даты].
+Работаю: [дни и часы].
+Запись открыта, напишите или позвоните: +7 (916) 382-52-72
+
+Мытищи, Шараповский пр., с7
+kosmetic.pro</div><button type="button" data-t="sched">Копировать</button></section><section><h2>Сообщение прежним клиентам</h2><p class="n">Отправляйте лично тем, кто уже к вам обращался. Имя впишите своё в каждом сообщении.</p><div class="t" id="old" contenteditable="true">Здравствуйте, [имя]! С наступающим Новым годом, желаю красоты и радости.
+Если после процедуры вам пора на коррекцию или появились вопросы по уходу, напишите, подберём время.</div><button type="button" data-t="old">Копировать</button></section><section><h2>Три идеи для сторис</h2><h3>1. Фото кабинета с новогодним декором</h3><div class="t" id="s1" contenteditable="true">Встречаю праздники. С наступающим!</div><button type="button" data-t="s1">Копировать подпись</button><h3>2. Работа клиентки, если она разрешила показать</h3><div class="t" id="s2" contenteditable="true">Брови без карандаша в новогоднее утро.</div><button type="button" data-t="s2">Копировать подпись</button><h3>3. Опрос</h3><div class="t" id="s3" contenteditable="true">Что вы дольше всего рисуете по утрам: брови, стрелки или губы?</div><button type="button" data-t="s3">Копировать подпись</button></section><section><h2>Текст подарочного сертификата</h2><p class="n">Сумму, имя и срок впишите сами.</p><div class="t" id="cert" contenteditable="true">Подарочный сертификат
+на перманентный макияж
+Елена Андронова, Мытищи
+
+Зона или сумма: ____
+Кому: ____
+От кого: ____
+Действует до: ____
+
+Запись: +7 (916) 382-52-72
+Мытищи, Шараповский пр., с7</div><button type="button" data-t="cert">Копировать</button></section>
+</main>
+<script>
+document.querySelectorAll('button[data-t]').forEach(function(b){var l=b.textContent;b.onclick=function(){
+var e=document.getElementById(b.dataset.t),s=e.innerText;
+function ok(){b.textContent='Скопировано';setTimeout(function(){b.textContent=l},1500)}
+function old(){var r=document.createRange();r.selectNodeContents(e);var g=getSelection();g.removeAllRanges();g.addRange(r);
+if(document.execCommand('copy'))ok();else b.textContent='Выделено, нажмите «Копировать»'}
+if(navigator.clipboard)navigator.clipboard.writeText(s).then(ok,old);else old()}});
+</script></body></html>

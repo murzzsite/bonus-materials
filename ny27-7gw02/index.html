@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Новогодний набор: Ольга Лизогуб, внешний директор по маркетингу</title>
+<style>
+:root{--a:#35606e}*{box-sizing:border-box}
+body{margin:0;background:#faf8f5;color:#222;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:26px;line-height:1.2;margin:8px 0 6px;color:var(--a)}
+h2{font-size:19px;margin:0 0 8px}h3{font-size:15px;margin:16px 0 6px}
+section{background:#fff;border:1px solid #e8e3dc;border-top:3px solid var(--a);border-radius:12px;padding:16px;margin-top:16px}
+.t{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f4f0;border-radius:8px;padding:12px}
+.n{margin:0 0 8px;font-size:14px;color:#6a645c}
+button{margin-top:8px;width:100%;min-height:46px;border:0;border-radius:10px;background:var(--a);color:#fff;font:600 16px system-ui,sans-serif;cursor:pointer}
+</style></head><body><main>
+<h1>Новогодний набор</h1>
+<p>Ольга Лизогуб, внешний директор по маркетингу</p>
+<p class="n">Любой текст можно поправить прямо здесь: нажмите на него, измените и скопируйте.</p>
+<section><h2>Поздравительный пост</h2><div class="t" id="post" contenteditable="true">С наступающим Новым годом!
+
+Желаю собственникам, чтобы в новом году каждый вложенный в маркетинг рубль был виден, а управление не забирало выходные. Хороших праздников и настоящего отдыха.
+
+Ольга Лизогуб</div><button type="button" data-t="post">Копировать</button></section><section><h2>Пост про график</h2><p class="n">Перед публикацией впишите свои даты вместо слов в квадратных скобках.</p><div class="t" id="sched" contenteditable="true">График на праздники
+
+Диагностики не провожу: с [дата] по [дата].
+На связи: [когда отвечаете].
+С [дата] работаю как обычно.
+
+ollizogub.ru</div><button type="button" data-t="sched">Копировать</button></section><section><h2>Сообщение прежним клиентам</h2><p class="n">Отправляйте лично тем, кто уже к вам обращался. Имя впишите своё в каждом сообщении.</p><div class="t" id="old" contenteditable="true">Здравствуйте, [имя]! С наступающим Новым годом, спасибо за совместную работу и разговоры в этом году.
+Если перед планированием захотите посмотреть, какие расходы на маркетинг окупаются, напишите мне.</div><button type="button" data-t="old">Копировать</button></section><section><h2>Три идеи для сторис</h2><h3>1. Фото рабочего стола с планом на год</h3><div class="t" id="s1" contenteditable="true">Что из расходов на маркетинг вы возьмёте в новый год, а что пора проверить?</div><button type="button" data-t="s1">Копировать подпись</button><h3>2. Короткое видео с советом</h3><div class="t" id="s2" contenteditable="true">Перед новым бюджетом выпишите каналы и напротив каждого: сколько вложили и сколько вернулось.</div><button type="button" data-t="s2">Копировать подпись</button><h3>3. Открытка</h3><div class="t" id="s3" contenteditable="true">С наступающим! Понятных цифр.</div><button type="button" data-t="s3">Копировать подпись</button></section><section><h2>Текст подарочного сертификата</h2><p class="n">Сумму, имя и срок впишите сами.</p><div class="t" id="cert" contenteditable="true">Подарочный сертификат
+на работу с маркетинг-стратегом Ольгой Лизогуб
+
+Формат: ____
+Кому: ____
+От кого: ____
+Действует до: ____
+
+ollizogub.ru</div><button type="button" data-t="cert">Копировать</button></section>
+</main>
+<script>
+document.querySelectorAll('button[data-t]').forEach(function(b){var l=b.textContent;b.onclick=function(){
+var e=document.getElementById(b.dataset.t),s=e.innerText;
+function ok(){b.textContent='Скопировано';setTimeout(function(){b.textContent=l},1500)}
+function old(){var r=document.createRange();r.selectNodeContents(e);var g=getSelection();g.removeAllRanges();g.addRange(r);
+if(document.execCommand('copy'))ok();else b.textContent='Выделено, нажмите «Копировать»'}
+if(navigator.clipboard)navigator.clipboard.writeText(s).then(ok,old);else old()}});
+</script></body></html>
